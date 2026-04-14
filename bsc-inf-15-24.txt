@@ -1,0 +1,12 @@
+* commit 85bf863794b90318754ec3b565d49c72640fa356
+| Author: bsc-inf-15-24 <bsc-inf-15-24@unima.ac.mw>
+| Date:   Fri Mar 6 10:50:57 2026 +0200
+| 
+|     add login form
+| 
+* commit 70f71ff9971fb5407c6a12d94bcda1adb56387c3
+  Author: bsc-inf-15-24 <bsc-inf-15-24@unima.ac.mw>
+  Date:   Fri Mar 6 10:14:25 2026 +0200
+  
+      Initial commit: add homepage HTML structure
+
